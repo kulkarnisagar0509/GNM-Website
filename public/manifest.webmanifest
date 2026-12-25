@@ -1,0 +1,12 @@
+{
+  "name": "Global Nurse Mentor",
+  "short_name": "GNM",
+  "description": "NCLEX exam guidance and nursing career mentorship from a Canada-based clinical nurse manager.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#006064",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "256x256", "type": "image/png", "purpose": "any" }
+  ]
+}

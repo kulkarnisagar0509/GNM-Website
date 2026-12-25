@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://globalnursementor.ca/sitemap.xml
+Host: https://globalnursementor.ca
